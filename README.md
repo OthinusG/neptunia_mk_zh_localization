@@ -19,7 +19,7 @@
 ## 参与汉化
 
 1. 从[工程计划](localization_project_plan.md)领取批次，按资产、脚本编号和 `stable_id` 查看上下文。
-2. 依据[汉化规范](localization_standards.md)和[术语表](analysis/neptunia_glossary.json)填写并复核译文。共享名词以[初代汉化固定版本](https://github.com/OthinusG/neptunia_zh_localization/tree/c54ddae1cab888b58fc8791243ea9c7b44120cb3)为依据。
+2. 依据[汉化规范](localization_standards.md)、[术语表](analysis/neptunia_glossary.json)和[术语证据索引](analysis/terminology_candidates.tsv)填写并复核译文。所有与初代共享的专有名词和固定游戏术语均以[初代汉化固定版本](https://github.com/OthinusG/neptunia_zh_localization/tree/c54ddae1cab888b58fc8791243ea9c7b44120cb3)为依据，包括嵌在对白、说明、复合道具或技能名中的专名。
 3. 按计划完成结构及内容检查，更新[工程计划](localization_project_plan.md)和[修改索引](localization_modification_index.md)后提交。
 
 当前交付是语料与工程文档基线。提取器、回填器、可运行补丁和游戏内验证属于后续里程碑。项目约定见 [AGENTS.md](AGENTS.md)，长期技术记录见 [MEMORY.md](MEMORY.md)。
